@@ -18,7 +18,6 @@ A Minecraft Harness for AI agents to learn new skills and imitate player example
 **Project Lead:** Ben Pham  
 📧 Email: ben.pham@sjsu.edu  
 💼 LinkedIn: https://www.linkedin.com/in/benpham3206/
-📱 Phone: (408) 461-7971  
 🏢 Office Hours: Monday/Wednesday: 10 AM - 2 PM, Saturday: 12 - 4 PM. Discord: bingbenbong
 
 ## Contributors
